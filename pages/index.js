@@ -25,6 +25,10 @@ export default function Home() {
            <td>柏 祐太郎</td>
            <td>2025/2/25</td>
          </tr>
+         <tr>
+           <td>Andrew</td>
+           <td>2026/12/26</td>
+         </tr>
        </table>      
 </main>
       <Footer />
